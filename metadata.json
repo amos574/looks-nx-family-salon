@@ -1,0 +1,6 @@
+{
+  "name": "Looks Nx Family Salon",
+  "description": "Unisex & Family Salon on MG Road, Motilal Nagar No. 2, Goregaon West, Mumbai. Serving since 2017 with hair care, L'Oreal rituals, facials, nails, and bridal makeup. Open daily 9 AM – 11 PM.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
